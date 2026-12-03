@@ -7,6 +7,52 @@
 
 # PROGRESS
 
+# 20261203
+- AI Coding Interview Steps
+```
+
+0. 先講好時間分配（例如 60 分鐘：需求 5 / spec 5 / MVP 15 / 邊界情況 15 / 擴充）
+
+1. 討論需求：目標是什麼、誰會用、規模多大
+
+2. 用具體例子確認語意
+   - I/O 範例表（正常情況、cycle、邊界情況），每一列都要對方確認
+   - 這張表就是第一批測試
+
+3. Spec（一份 spec.md）
+   - 前提：POC、30 分鐘、先做出最簡單能跑的版本再迭代
+   - Goal / In scope / Out of scope
+   - Done when：驗收條件
+   - 設計：tech stack、怎麼 build 和 run、核心演算法、檔案結構
+   - 型別規則：不用 Any，同一種狀態只用一種表示方式，邊界用 pydantic，跑 pyright
+   - Plan：分成幾個 phase，每個 phase 寫清楚做什麼、怎麼驗證
+
+
+Spec doc
+Plan doc
+Tech design doc
+discussion log doc
+
+
+4. 每個 phase 都走這個循環（TDD）
+   a. 先寫測試，看到它失敗
+Independent checkers
+
+   b. 實作，看到它通過，再跑完整的測試
+   c. 用另一種方式驗證：oracle、隨機測試、e2e（核心邏輯不 mock）
+   d. 自己 review AI 的 diff，每一行都要能解釋
+   e. commit，訊息寫清楚為什麼
+
+5. 需求改變時：先改 spec 和 I/O 範例表，再改 code
+
+6. 全程維護決策紀錄：討論過什麼、同意了什麼、還沒決定什麼、AI 的哪些建議被拒絕以及原因
+
+7. 收尾
+   - 更新 spec：已完成 / 已知問題 / Roadmap
+   - README 寫上 run 和 test 的指令，working tree 要乾淨
+   - 用 30 秒總結取捨和下一步
+```
+
 # 20261128
 - Claude prompt / skill clean local git worktree
   - https://github.com/yennanliu/utility_shell/blob/master/claude_code/prompt.sh#L36
