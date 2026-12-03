@@ -9,6 +9,7 @@
 
 # 20261203
 - AI Coding Interview Steps
+- https://github.com/yennanliu/ai_experiment/issues
 ```
 
 0. 先講好時間分配（例如 60 分鐘：需求 5 / spec 5 / MVP 15 / 邊界情況 15 / 擴充）
