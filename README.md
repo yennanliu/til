@@ -8,6 +8,12 @@
 # PROGRESS
 
 # 20261224
+- herdr 介紹
+- https://herdr.dev/
+```
+Herdr 是一款專為 AI 程式碼代理人（Coding Agents）打造的開源終端機工作區管理器（以 Rust 編寫的單一執行檔），定位像是「會看懂 Agent 狀態的 tmux」。它採用 Client-Server 架構，讓多個 CLI 代理人在背景持續執行，並把各自狀態彙整成看板，解決同時開好幾個 Agent 時「不知道誰卡住、斷線就丟進度」的痛點。
+```
+
 - 網站叫做 OS Visualized，將作業系統的底層原理做成互動式視覺化教學，可以一步一步看到作業系統是怎麼運作的。
   - https://os-visualized.vercel.app/#/what-is-an-os/1
   - https://www.threads.com/@eliolee0925/post/DhR5l4smL2Q?
