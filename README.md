@@ -7,6 +7,22 @@
 
 # PROGRESS
 
+# 20261224
+- 網站叫做 OS Visualized，將作業系統的底層原理做成互動式視覺化教學，可以一步一步看到作業系統是怎麼運作的。
+  - https://os-visualized.vercel.app/#/what-is-an-os/1
+  - https://www.threads.com/@eliolee0925/post/DhR5l4smL2Q?
+```
+之前有分享過一個演算法學習網站 Algo Lab，最近發現同一位作者又推出了新的作品！
+網站叫做 OS Visualized，將作業系統的底層原理做成互動式視覺化教學，可以一步一步看到作業系統是怎麼運作的。
+✦ 55 堂課程
+✦ 支援 22 種語言
+✦ 互動式動畫與圖解
+✦ 涵蓋行程與執行緒、CPU 排程、記憶體管理、檔案系統等主題
+✦ 免費使用
+我覺得這種視覺化的學習方式真的蠻棒的，能讓一些比較抽象的概念更容易理解。
+
+```
+
 # 20261203
 - AI Coding Interview Steps
 - https://github.com/yennanliu/ai_experiment/issues
