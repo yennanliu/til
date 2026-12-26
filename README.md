@@ -7,6 +7,14 @@
 
 # PROGRESS
 
+# 20261226
+- codex bypass confirmation
+```bash
+codex --dangerously-bypass-approvals-and-sandbox
+
+claude --dangerously-skip-permissions
+```
+
 # 20261224
 - herdr 介紹
 - https://herdr.dev/
