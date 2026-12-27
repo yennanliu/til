@@ -7,6 +7,10 @@
 
 # PROGRESS
 
+# 20261227
+- macbook NOT goes sleep
+  - https://github.com/yennanliu/utility_shell/blob/master/mac_not_sleep.sh
+
 # 20261226
 - codex bypass confirmation
 ```bash
