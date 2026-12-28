@@ -12,6 +12,7 @@
   - https://github.com/yennanliu/utility_shell/blob/master/mac_not_sleep.sh
 - PStack blog post (mine)
   - https://yennj12.js.org/yennj12_blog_V4/search/?q=pstack
+  - https://github.com/cursor/plugins/tree/main/pstack
 
 # 20261226
 - codex bypass confirmation
