@@ -8,6 +8,8 @@
 # PROGRESS
 
 # 20261231
+- GCP colab - build-ai-agents-3-ways
+  - https://codelabs.developers.google.com/build-ai-agents-3-ways
 - prompt to prevent memoery limit exceeded in `claude`
 ```
 想預防的話，可以在 ~/.claude/CLAUDE.md 加一條規則，每個 repo 的 session 都會讀到。這個檔案你目前沒有，內容可以是：
