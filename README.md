@@ -7,6 +7,17 @@
 
 # PROGRESS
 
+# 20261231
+- prompt to prevent memoery limit exceeded in `claude`
+```
+想預防的話，可以在 ~/.claude/CLAUDE.md 加一條規則，每個 repo 的 session 都會讀到。這個檔案你目前沒有，內容可以是：
+
+## Auto-memory
+- MEMORY.md 每則一行、150 字以內，只寫主題與重點；PR 狀態、revision、進度細節寫在主題檔。
+- 更新既有主題時改寫那一行，不要一直往後加。
+- 索引超過 20KB 時，先合併已結案的舊條目再新增。
+```
+
 # 20261229
 - `TLA+` - TLA+（Temporal Logic of Actions）
   - 是一種在正式寫程式碼之前，用來「模擬並找出系統設計漏洞」的數學規格語言。
