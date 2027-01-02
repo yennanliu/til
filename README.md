@@ -8,6 +8,18 @@
 # PROGRESS
 
 # 20270102
+- SWE agents
+    - https://youtu.be/gorfUzjFmic?si=UsWFV-FMoVPNvvbm&t=303
+	- SWE agent, mini-swe agent
+	  - https://swe-agent.com/latest/
+	  - https://mini-swe-agent.com/latest/
+	  - https://github.com/swe-agent/swe-agent
+	- openhands
+	  - https://github.com/OpenHands/openhands
+- workflows
+  - DSPy
+  - https://jina.ai/zh-TW/news/dspy-not-your-average-prompt-engineering/
+
 - 大神 Matt Pocock 分享了一份 Great AI Coding Talks 播放清單
   - https://www.youtube.com/playlist?list=PLCHWqXZ-4dH0
 ```
