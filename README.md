@@ -8,6 +8,9 @@
 # PROGRESS
 
 # 20270102
+- AI framework scope
+<p align="center"><img src ="./doc/pic/framework_scope.png" ></p>
+
 - SWE agents
     - https://youtu.be/gorfUzjFmic?si=UsWFV-FMoVPNvvbm&t=303
 	- SWE agent, mini-swe agent
