@@ -7,6 +7,17 @@
 
 # PROGRESS
 
+# 20270102
+- 大神 Matt Pocock 分享了一份 Great AI Coding Talks 播放清單
+  - https://www.youtube.com/playlist?list=PLCHWqXZ-4dH0
+```
+大神 Matt Pocock 分享了一份 Great AI Coding Talks 播放清單，裡面有 89 部影片，
+內容全是 AI 寫程式相關的演講。
+從怎麼用 AI Agent，
+到團隊怎麼把 coding 交給 AI。
+還有很多實戰經驗分享。
+```
+
 # 20261231
 - GCP colab - build-ai-agents-3-ways
   - https://codelabs.developers.google.com/build-ai-agents-3-ways
