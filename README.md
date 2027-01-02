@@ -13,6 +13,7 @@
 	- SWE agent, mini-swe agent
 	  - https://swe-agent.com/latest/
 	  - https://mini-swe-agent.com/latest/
+	  - https://github.com/SWE-agent/mini-swe-agent/ (prefer)
 	  - https://github.com/swe-agent/swe-agent
 	- openhands
 	  - https://github.com/OpenHands/openhands
